@@ -1,7 +1,7 @@
 {
 "schemaVersion": 1,
-"updatedAt": "2026-12-07",
-"updatedLabel": "2026 年第 4 季暨 2027 年初台灣全銀行卡片回饋庫",
+"updatedAt": "2026-12-28",
+"updatedLabel": "2027 年第 1 季台灣全銀行卡片回饋庫",
 "cardPresets": [
 {
 "id": "ctbc_linepay_credit",
@@ -13,33 +13,14 @@
 "rewardRatePercent": 1.0,
 "rewardName": "LINE POINTS",
 "bonusHighlights": [
-"國內一般消費 1% LINE POINTS 無上限，海外消費 2.8% 無上限",
-"指定飯店、旅遊訂房（如 Hotels.com）最高 16% 回饋",
-"綁定 LINE Pay 享指定合作通路不定時加碼"
+"國外實體商店最高 2.8% 回饋",
+"指定合作通路最高 16%（依活動代碼、名額與上限而定）"
 ],
 "exclusions": [
-"四大超商、全聯／大全聯、各項稅款及規費不回饋",
-"歐盟／英國實體消費不列入一般消費回饋"
+"超商、全聯、學雜費與公用事業代繳無回饋",
+"非一般消費項目不計回饋"
 ],
-"note": "鼎極卡綁定 LINE Pay 即可享免年費優惠"
-},
-{
-"id": "ctbc_uniopen_credit",
-"name": "中國信託 uniopen 聯名卡",
-"bankCode": "822",
-"bankName": "中國信託",
-"cardType": "CREDIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 1.0,
-"rewardName": "OPENPOINT",
-"bonusHighlights": [
-"統一企業旗下關係企業指定通路最高 3% OPENPOINT",
-"國外實體消費最高享 11% 回饋（含登錄加碼）"
-],
-"exclusions": [
-"非指定統一通路僅享基本回饋，部分代收繳費項目排除"
-],
-"note": "適合常在 7-ELEVEN、康是美及統一時代百貨消費者"
+"note": "需綁定 LINE Pay 帳號始可獲得點數回饋。"
 },
 {
 "id": "ctbc_linepay_debit",
@@ -51,14 +32,14 @@
 "rewardRatePercent": 1.0,
 "rewardName": "LINE POINTS",
 "bonusHighlights": [
-"國內一般消費 1% LINE POINTS 無上限，海外消費 2.8%",
-"免年費、免財力證明，帳戶有餘額即可直接扣款消費"
+"國內外一般消費 1% 點數回饋",
+"國外實體商店最高 2.5% 回饋"
 ],
 "exclusions": [
-"超商、全聯／大全聯、公用事業代扣繳及稅費不回饋",
-"無信用卡分期與預借現金功能"
+"超商、全聯及多數代扣繳項目無回饋",
+"需帳戶有足夠餘額扣款"
 ],
-"note": "適合學生與無信用卡族群累積 LINE POINTS"
+"note": "免年費，適合無信用卡族群綁定 LINE Pay 使用。"
 },
 {
 "id": "cathay_cube_credit",
@@ -68,486 +49,417 @@
 "cardType": "CREDIT",
 "rewardType": "POINTS",
 "rewardRatePercent": 3.0,
-"rewardName": "小樹點(信用卡)",
+"rewardName": "小樹點",
 "bonusHighlights": [
-"玩數位、樂饗購、趣旅行、集精選等五大權益每日可透過 CUBE App 切換，最高 3%~3.3% 無上限",
-"App 不定期發放快閃加碼券（如售票系統、指定餐飲最高加碼至 5%~10%）"
+"玩數位/樂饗購/趣旅行依 Level 1~3 享 2%~3.3% 回饋",
+"集精選/全支付/台塑家指定通路 2% 回饋（每日限切換 1 次）"
 ],
 "exclusions": [
-"超商（除指定權益外）、全聯／大全聯、學費與稅款不回饋",
-"未切換至對應權益方案僅享 0.3% 一般消費回饋"
+"2027 上半年移除淘寶/天貓、Booking.com、Airbnb",
+"集精選移除 7-11（改台塑家）、全聯（改全支付方案）",
+"2027/3/1 起每月方案回饋金額上限調降為額度加計 20 萬元"
 ],
-"note": "每日限切換一次權益，需留意當日刷卡通路屬性"
+"note": "未切換對應方案之一般消費僅 0.3% 回饋。"
 },
 {
-"id": "cathay_debit",
-"name": "國泰世華 i刷金融卡／KOKO簽帳金融卡",
+"id": "cathay_koko_debit",
+"name": "國泰世華 簽帳金融卡",
 "bankCode": "013",
 "bankName": "國泰世華",
 "cardType": "DEBIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 0.3,
-"rewardName": "小樹點",
+"rewardType": "NONE",
+"rewardRatePercent": 0.0,
+"rewardName": "無常態回饋",
 "bonusHighlights": [
-"2027 年一般消費享 0.3% 點數回饋，可與 CUBE 信用卡小樹點合併折抵",
-"點數效期 3 年，可於國泰優惠 App 兌換票券或折抵指定消費"
+"不定期搭配指定通路或國泰活動享刷卡優惠"
 ],
 "exclusions": [
-"簽帳金融卡點數不可直接進行信用卡帳單即時折抵",
-"稅款、學費、醫療費及超商代收不計入一般消費"
+"無常態性國內外一般消費現金或點數回饋",
+"超商、全聯等通路不列入消費活動計算"
 ],
-"note": "點數可與名下國泰信用卡小樹點合併累計使用"
+"note": "主要用於提款、轉帳與小額支付，建議搭配 CUBE 卡消費。"
 },
 {
 "id": "esun_unicard_credit",
-"name": "玉山 Unicard 信用卡",
+"name": "玉山 Unicard",
 "bankCode": "808",
-"bankName": "玉山銀行",
+"bankName": "玉山",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
-"rewardRatePercent": 1.0,
+"rewardRatePercent": 3.0,
 "rewardName": "玉山 e point",
 "bonusHighlights": [
-"帳單 e 化加玉山帳戶自扣享一般消費 1% 無上限（未達成 0.3%）",
-"百大特店依方案享「簡單選 3%」、「任意選 8 家 3.5%」、「UP 選最高 4.5%」"
+"簡單選 3%、任意選自選 8 家 3.5%、UP選百大指定 4.5%",
+"加碼部分每月上限分別為 1,000/1,000/5,000 點"
 ],
 "exclusions": [
-"採逐筆分項計算（基本與加碼分開算），小額消費易受四捨五入影響",
-"e point 折抵單筆消費最高折抵 30%，超商與稅費不回饋"
+"2027 上半年 UP選訂閱費由 149 點調升至 199 點",
+"移除街口支付、屈臣氏、昇恆昌等指定通路",
+"超商、全聯與一般非指定通路僅 1%"
 ],
-"note": "UP 選需完成指定任務或以 149 點 e point 訂閱，月上限 5,000 點"
+"note": "新增美廉社、秀泰影城、好樂迪等指定通路。"
 },
 {
 "id": "esun_ubear_credit",
 "name": "玉山 U Bear 信用卡",
 "bankCode": "808",
-"bankName": "玉山銀行",
+"bankName": "玉山",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 3.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"指定網路消費（含 LINE Pay、街口支付及主流電商）享 3% 現金回饋（需電子帳單+自扣）",
-"指定影音娛樂與 AI 訂閱（Netflix、ChatGPT、Gemini、Steam 等）享 10% 回饋"
+"網購與指定行動支付享 3%（含 2% 加碼上限 150 元/期）",
+"指定影音娛樂訂閱最高 10% 回饋"
 ],
 "exclusions": [
-"網購 3% 每月回饋上限受限（約刷 7,500 元封頂），超商與全聯不列入網購",
-"若未設定玉山帳戶自動扣繳，網購回饋降為 2.5%"
+"不含超商、保費及小額支付平台",
+"回饋直接折抵當期帳單"
 ],
-"note": "當期帳單直接折抵現金，無需手動兌換點數"
+"note": "原權益延續至 2027/2/28，須綁定電子/簡訊帳單與玉山帳戶自扣。"
 },
 {
-"id": "esun_debit",
-"name": "玉山簽帳金融卡（含 Pi 拍兔／數位帳戶金融卡）",
+"id": "esun_kumamon_credit",
+"name": "玉山 熊本熊卡",
 "bankCode": "808",
-"bankName": "玉山銀行",
-"cardType": "DEBIT",
+"bankName": "玉山",
+"cardType": "CREDIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
-"rewardName": "現金回饋／P幣",
+"rewardRatePercent": 2.5,
+"rewardName": "現金回饋",
 "bonusHighlights": [
-"一般消費享 0.3% 基本回饋，搭配玉山 Wallet 綁定支付享不定期筆筆加碼",
-"Pi 拍兔簽帳金融卡綁定 Pi 拍錢包指定通路最高 2%~4% P幣"
+"日本一般消費 2.5% 無上限，指定商店登錄加碼 6% 最高 8.5%",
+"街口支付登錄加碼 6%，合計最高 6.5%（合併每期上限 400 元）"
 ],
 "exclusions": [
-"超商、全聯、繳稅及公用事業代扣繳不計回饋"
+"雙幣卡海外消費需以外幣帳戶扣款",
+"加碼回饋需於活動期間完成登錄"
 ],
-"note": "開啟玉山數位帳戶即可同步申辦"
+"note": "2027 Q1 權益適用至 2027/3/31。"
 },
 {
 "id": "taishin_richart_credit",
-"name": "台新 Richart 信用卡（整合切換刷）",
+"name": "台新 Richart 信用卡",
 "bankCode": "812",
-"bankName": "台新銀行",
+"bankName": "台新",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
 "rewardRatePercent": 3.3,
-"rewardName": "台新 Point(信用卡)",
+"rewardName": "台新 Point",
 "bonusHighlights": [
-"2026 下半年至 2027 年底整合原太陽/玫瑰/@GoGo/FlyGo，享 7+1 大方案切換最高 3.3%~10%",
-"Pay著刷綁定台新 Pay 享 3.8% 無上限、LINE Pay 享 2.3%（領券再加碼 1.5%）",
-"保費免切換直接享 1.3% 回饋，假日刷享節假日 2% 無上限"
+"7 大刷方案最高 3.3%~3.8%（須達 Level 2 帳戶自扣條件）",
+"Chill刷 2.0 指定餐飲/手搖/寵物最高 10% 至 2027/3/31"
 ],
 "exclusions": [
-"需使用台新帳戶自動扣繳卡費才享 Level 2 完整加碼（未設定僅 0.3%）",
-"回饋採無條件捨去計算，小額交易回饋率較易被吃掉；街口支付已移出假日刷"
+"2027 Q1 LINE Pay 領券加碼降至 0.7%（上限 300 點），最高降為 3.0%",
+"未達條件或未切換對應方案僅 0.3% 回饋"
 ],
-"note": "每日限透過 Richart Life App 切換一次方案，名下多張切換刷卡共享當日權益"
+"note": "主力 7 大刷權益適用至 2027/12/31；保費一次付清最高 1.3%。"
 },
 {
 "id": "taishin_richart_debit",
-"name": "台新 Richart 簽帳金融卡（綠狗卡）",
+"name": "台新 Richart 簽帳金融卡",
 "bankCode": "812",
-"bankName": "台新銀行",
+"bankName": "台新",
 "cardType": "DEBIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內外一般消費享 0.5% 現金回饋無上限",
-"整合 Richart 數位帳戶活存與跨轉跨提優惠，即時扣款控管預算"
+"國內一般消費 0.5% 無上限",
+"指定通路或行動支付配合不定期加碼活動"
 ],
 "exclusions": [
-"四大超商、全聯、稅款及規費不計入一般消費回饋"
+"超商、全聯及代扣繳項目無回饋",
+"非一般消費項目不列入計算"
 ],
-"note": "無信用卡額度限制，適合日常小額支付與數位帳戶管理"
+"note": "台新與新光銀行 2027/1/1 正式合併，留意系統轉換公告。"
 },
 {
-"id": "fubon_j_credit",
-"name": "台北富邦 J 卡（含 JU 卡）",
+"id": "fubon_costco_credit",
+"name": "台北富邦 Costco 聯名卡",
 "bankCode": "012",
 "bankName": "台北富邦",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
-"rewardRatePercent": 1.0,
-"rewardName": "LINE POINTS / 現金回饋",
+"rewardRatePercent": 2.0,
+"rewardName": "好多金",
 "bonusHighlights": [
-"日本、韓國、泰國旅遊消費基本 3% 無上限，登錄加碼當地指定店家最高 6%（交通卡最高 10%）",
-"國內一般消費綁定電子帳單享 1% 回饋無上限"
+"好市多賣場 2%、線上購物 3%、店外一般消費 1% 無上限",
+"好市多自助加油最高 3%（加碼 1% 每期上限 200 元）"
 ],
 "exclusions": [
-"日韓泰加碼 3% 需限量登錄且單筆滿千，每季有回饋上限",
-"超商、全聯及歐盟實體消費不計入回饋"
+"好多金僅限折抵好市多會費或賣場消費",
+"超商、全聯與多數代扣繳項目不計店外回饋"
 ],
-"note": "旅日韓主力神卡，可自選 LINE POINTS 或刷卡金回饋版本"
+"note": "主要權益已確認延續至 2027 年底。"
 },
 {
 "id": "fubon_momo_credit",
-"name": "台北富邦 momo 聯名卡",
+"name": "台北富邦 momo 卡",
 "bankCode": "012",
 "bankName": "台北富邦",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
 "rewardRatePercent": 3.0,
-"rewardName": "mo幣",
+"rewardName": "mo 幣",
 "bonusHighlights": [
-"momo 購物網全站筆筆享 3% mo幣回饋無上限，精選千大品牌最高 7%",
-"海外消費享 2% 回饋，國內一般消費 1% 回饋"
+"momo 站內指定消費最高 3% mo 幣回饋",
+"每期回饋上限翻倍為 2,000 mo 幣（至 2027/1 結帳帳單）"
 ],
 "exclusions": [
-"mo幣有使用期限且限於 momo 通路折抵使用",
-"超商、繳稅及非一般消費項目不回饋"
+"店外一般消費回饋較低（1%）",
+"mo 幣具使用期限且僅限 momo 生態圈折抵"
 ],
-"note": "momo 網購族必備，1 點 mo幣等同 1 元折抵"
-},
-{
-"id": "fubon_debit",
-"name": "台北富邦簽帳金融卡（數位生活／一般金融卡）",
-"bankCode": "012",
-"bankName": "台北富邦",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般刷卡消費享 0.5% 現金回饋，指定數位與行動支付檔期享加碼優惠",
-"支援 Apple Pay、Google Pay、LINE Pay 與悠遊卡自動加值功能"
-],
-"exclusions": [
-"超商代收、稅費、學費及公用事業費用不計回饋"
-],
-"note": "適合富邦存戶日常小額簽帳使用"
-},
-{
-"id": "sinopac_daway_credit",
-"name": "永豐 DAWAY 信用卡",
-"bankCode": "807",
-"bankName": "永豐銀行",
-"cardType": "CREDIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 2.0,
-"rewardName": "LINE POINTS",
-"bonusHighlights": [
-"綁定 LINE Pay 消費享高比例 LINE POINTS 回饋（搭配永豐帳戶自扣享加碼）",
-"國內外一般消費享基礎無上限回饋，新戶享額外行動支付加碼"
-],
-"exclusions": [
-"超商、全聯、各項稅款與規費不計入 LINE Pay 加碼回饋",
-"加碼部分設有每月回饋點數上限"
-],
-"note": "LINE Pay 行動支付主力卡之一，建議搭配 DAWHO 帳戶自扣"
+"note": "2027/2 後上限與權益請依富邦最新公告為準。"
 },
 {
 "id": "sinopac_dawho_credit",
 "name": "永豐 DAWHO 現金回饋信用卡",
 "bankCode": "807",
-"bankName": "永豐銀行",
+"bankName": "永豐",
+"cardType": "CREDIT",
+"rewardType": "CASHBACK",
+"rewardRatePercent": 3.5,
+"rewardName": "現金回饋",
+"bonusHighlights": [
+"大戶等級國內 3.5%、國外 4.5%（加碼上限 400 元/期）",
+"大戶 Plus 等級國內 5%、國外 6%（加碼上限 1,000 元/期）"
+],
+"exclusions": [
+"未達大戶等級（大大）僅享國內 1%、國外 2%",
+"須綁定電子/行動帳單並以 DAWHO 帳戶自動扣繳"
+],
+"note": "權益適用至 2027/6/30；大戶需月均財富 30 萬或單筆換匯 5,000 元。"
+},
+{
+"id": "sinopac_daway_credit",
+"name": "永豐 DAWAY 卡",
+"bankCode": "807",
+"bankName": "永豐",
+"cardType": "CREDIT",
+"rewardType": "POINTS",
+"rewardRatePercent": 2.0,
+"rewardName": "LINE POINTS",
+"bonusHighlights": [
+"符合 DAWAY GO 條件綁定 LINE Pay 享加碼 1.5%（上限 300 點/期）",
+"國外一般消費 2.5% 無上限，韓國指定店家登錄最高再疊加回饋"
+],
+"exclusions": [
+"超商、全聯等非一般消費無回饋",
+"新戶高回饋需符合新戶定義並完成指定任務"
+],
+"note": "2027 年新戶與活動規則依永豐最新公告為主。"
+},
+{
+"id": "sinopac_currency_credit",
+"name": "永豐 幣倍卡",
+"bankCode": "807",
+"bankName": "永豐",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 2.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"大戶等級（往來資產達 10 萬以上）享國內 2%、國外 3% 回饋，指定七大通路最高加碼至 7%~8%",
-"悠遊卡自動加值可計入指定通路加碼回饋"
+"國外一般消費 2% 無上限，達標精選通路再加碼 4%（上限 800 元/期）",
+"新申辦綁定 Apple Pay/Google Pay 額外加碼 2% 最高 8%"
 ],
 "exclusions": [
-"若未達大戶等級（大大等級），國內僅 1%、國外 2% 回饋",
-"超商、全聯及稅款不列入一般消費"
+"精選加碼須達成資產 10 萬或大戶等級且設定臺外幣自扣",
+"外幣帳款無法申請信用卡分期"
 ],
-"note": "需開立永豐 DAWHO 數位帳戶並設定自動扣繳"
+"note": "2027 上半年權益適用至 2027/6/30；可選美元/日圓/歐元。"
 },
 {
-"id": "sinopac_dawho_debit",
-"name": "永豐 DAWHO 簽帳金融卡",
+"id": "sinopac_green_credit",
+"name": "永豐 現金回饋 Green 卡",
 "bankCode": "807",
-"bankName": "永豐銀行",
-"cardType": "DEBIT",
+"bankName": "永豐",
+"cardType": "CREDIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 0.6,
+"rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內一般消費 0.6%、國外消費 1.5% 現金回饋無上限",
-"直接連結 DAWHO 數位帳戶，享高利活存與每月免費跨轉跨提"
+"國內 1%、海外 2% 一般消費無上限",
+"電子帳單+永豐自扣享指定綠色通路最高 5%（加碼上限 300 元/期）"
 ],
 "exclusions": [
-"超商、稅款、學費及代扣繳項目不回饋"
+"新戶悠遊自動加值 4% 與綠色通路共用每期 300 元上限",
+"須為電子/行動帳單與自扣戶"
 ],
-"note": "大戶數位帳戶標配金融卡，海外刷卡亦具一定回饋"
+"note": "2027 上半年權益適用至 2027/6/30；永豐 SPORT 卡 2027 起停止新申辦。"
 },
 {
 "id": "dbs_eco_credit",
 "name": "星展 eco 永續卡",
 "bankCode": "810",
-"bankName": "星展銀行",
-"cardType": "CREDIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 1.2,
-"rewardName": "現金積點",
-"bonusHighlights": [
-"國內外一般消費享 1.2% 現金積點無上限",
-"日韓泰新歐美指定海外實體消費享最高 5% 加碼回饋，低碳綠色通路最高 10%"
-],
-"exclusions": [
-"海外 5% 加碼設有每月回饋上限，超出回歸 1.2%",
-"超商、全聯、歐盟實體一般消費（非加碼國）與稅費不回饋"
-],
-"note": "現金積點需透過星展 Card+ App 手動兌換折抵帳單"
-},
-{
-"id": "dbs_aov_credit",
-"name": "星展傳說對決聯名卡",
-"bankCode": "810",
-"bankName": "星展銀行",
+"bankName": "星展",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
 "rewardRatePercent": 1.0,
 "rewardName": "現金積點",
 "bonusHighlights": [
-"設定星展帳戶自動扣繳享國內外一般消費 1% 無上限（未設定國內僅 0.2%）",
-"生活玩家精選通路（遊戲儲值、外送、影音等）享最高 10% 回饋，日韓泰新美歐實體 5%"
+"日、韓、泰、新加坡、美洲、歐洲指定地區實體最高 5%（加碼上限 600 點/期）",
+"Tesla 充電、Gogoro 電池資費等指定 eco 通路最高 10%（加碼上限 500 點/期）"
 ],
 "exclusions": [
-"精選 10% 通路每月消費約 5,555 元即達回饋上限",
-"必須綁定星展帳戶自動扣繳否則國內基本回饋大幅縮水"
+"非指定地區一般消費僅 1%",
+"歐洲地區非指定排除項目仍需依最新條款核對"
 ],
-"note": "遊戲玩家與數位娛樂消費高回饋神卡"
+"note": "國內外免切換方案 1% 無上限。"
 },
 {
-"id": "dbs_debit",
-"name": "星展簽帳金融卡（豐盛理財／一般金融卡）",
-"bankCode": "810",
-"bankName": "星展銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
+"id": "hsbc_cashback_credit",
+"name": "滙豐 現金回饋御璽卡",
+"bankCode": "081",
+"bankName": "滙豐",
+"cardType": "CREDIT",
+"rewardType": "POINTS",
+"rewardRatePercent": 1.22,
+"rewardName": "現金積點",
 "bonusHighlights": [
-"國內外刷卡消費享基礎現金回饋，豐盛理財客戶享跨國提款免手續費禮遇",
-"支援多幣別帳戶扣款，海外消費可直接扣外幣帳戶"
+"國內一般消費 1.22% 無上限",
+"海外一般消費 2.22% 無上限，保費享 1.22%"
 ],
 "exclusions": [
-"超商、稅款及規費不計入刷卡回饋"
+"超商、全聯及學費/稅費等非一般消費不回饋",
+"現金積點兌換航空哩程須留意兌換比例"
 ],
-"note": "適合已有星展外幣帳戶的存戶海外直接扣款"
+"note": "無腦刷無門檻，無需綁定帳戶自動扣繳。"
 },
 {
 "id": "hsbc_liveplus_credit",
 "name": "滙豐 Live+ 現金回饋卡",
 "bankCode": "081",
-"bankName": "滙豐銀行",
+"bankName": "滙豐",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
-"rewardRatePercent": 0.88,
+"rewardRatePercent": 3.88,
 "rewardName": "現金積點",
 "bonusHighlights": [
-"2027 Q1 延續餐飲、購物、娛樂三大指定通路享 3.88%（上限 888 元/月），設定滙豐帳戶自扣再 +1% 達 4.88%",
-"日、新、馬、越、菲、印、斯里蘭卡七國餐飲消費再加碼 1%，最高享 5.88%"
+"一般 0.88% 無上限，指定餐飲/購物/娛樂加碼 3% 合計 3.88%（上限 888 點/期）",
+"帳戶自扣再加 1%、指定亞洲國家餐飲再加 1%，最高 5.88%"
 ],
 "exclusions": [
-"一般消費無上限為 0.88%，自扣加碼 1% 每月上限 200 元",
-"歐洲實體店面、超商、全聯及稅費不列入回饋"
+"自扣與指定國家餐飲加碼上限各為 200 點/期",
+"非指定餐飲購物通路僅 0.88%"
 ],
-"note": "餐飲與百貨購物無腦神卡，涵蓋全台多數餐廳與外送平台"
+"note": "現行權益公告適用至 2027/3/31。"
 },
 {
-"id": "hsbc_cashback_credit",
-"name": "滙豐匯鑽卡",
+"id": "hsbc_diamond_credit",
+"name": "滙豐 匯鑽卡",
 "bankCode": "081",
-"bankName": "滙豐銀行",
+"bankName": "滙豐",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
-"rewardRatePercent": 1.0,
+"rewardRatePercent": 3.0,
 "rewardName": "現金積點",
 "bonusHighlights": [
-"指定行動支付、網購及外送通路（LINE Pay、街口、momo、Uber Eats 等）享 3% 回饋",
-"累積滿 5,000 點且滙豐帳戶往來資產達 30 萬，點數可翻倍兌換成 10,000 元刷卡金（等同 6%）"
+"指定網購/行動支付/影音通路享 3%（每期上限 2,000 點）",
+"累積 5,000 點且帳戶月均資產達 30 萬可翻倍兌換最高 6%"
 ],
 "exclusions": [
-"未達翻倍門檻前僅為 3%（上限 2,000 點/月），一般消費為 1%",
-"超商、全聯及歐盟實體消費不計回饋"
+"活動期間每正卡人最多翻倍兌換 2 份",
+"一般消費僅 1%"
 ],
-"note": "適合在滙豐有存款往來且常刷行動支付的用戶"
-},
-{
-"id": "hsbc_debit",
-"name": "滙豐環球 Visa 金融卡",
-"bankCode": "081",
-"bankName": "滙豐銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"卓越理財／運籌理財客戶享全球 ATM 提款免手續費及外幣直接扣款",
-"指定檔期刷卡消費享現金回饋與旅遊訂房折扣"
-],
-"exclusions": [
-"一般帳戶國內小額刷卡無常態高比例現金回饋"
-],
-"note": "主打跨國多幣別提款與海外消費免匯差優勢"
+"note": "跨年度權益適用至 2027/6/30。"
 },
 {
 "id": "scb_cashback_credit",
-"name": "渣打現金回饋御璽卡",
+"name": "渣打 現金回饋御璽卡",
 "bankCode": "052",
-"bankName": "渣打銀行",
+"bankName": "渣打",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內外一般消費享基礎現金回饋無上限，新戶享首刷加碼回饋禮遇",
-"渣打優先理財客戶搭配指定任務享更高比例加碼"
+"國內外一般消費享 1% 現金回饋無上限"
 ],
 "exclusions": [
-"超商、全聯、稅款、學費及歐盟實體交易不計入回饋",
-"現金回饋需累積達一定門檻方可透過系統兌換折抵"
+"超商、全聯及學費/稅款等不計回饋",
+"部分權益僅公告至年底，留意官方後續更新"
 ],
-"note": "不限通路簡單刷卡設計，免切權益"
-},
-{
-"id": "scb_debit",
-"name": "渣打 Visa 金融卡",
-"bankCode": "052",
-"bankName": "渣打銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般消費享基礎現金回饋，優先理財客戶享全球 ATM 提款優惠",
-"支援行動支付綁定與國外線上購物"
-],
-"exclusions": [
-"超商代收、公用事業費及稅款不回饋"
-],
-"note": "與渣打活存帳戶直接連動"
+"note": "1% 回饋已公告延續至 2027/6/30。"
 },
 {
 "id": "ubot_linebank_credit",
-"name": "聯邦 LINE Bank 聯名信用卡",
+"name": "聯邦 LINE Bank 聯名卡",
 "bankCode": "803",
-"bankName": "聯邦銀行",
+"bankName": "聯邦",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.0,
-"rewardName": "現金回饋",
+"rewardName": "刷卡金",
 "bonusHighlights": [
-"國內一般消費 1%、國外消費 2.5% 現金回饋無上限",
-"指定網購與數位娛樂通路（蝦皮、momo、酷澎、Netflix 等）享最高 4% 回饋（活動至 2027/7/31）"
+"國內 1%、國外 2.5% 無上限",
+"指定網購/影音/遊戲/售票再加碼 3%（上限 300 元/月），最高國內 4%、國外 5.5%"
 ],
 "exclusions": [
-"指定網購加碼 3% 設有每月回饋上限，需設定 LINE Bank 帳戶自動扣繳",
-"超商、全聯、歐盟實體消費及稅款不計回饋"
+"部分歐洲地區實體消費不適用回饋",
+"超商、全聯等非一般消費無回饋"
 ],
-"note": "網購主力神卡之一，回饋直接折抵次期帳單"
+"note": "權益適用至 2027/7/31，指定通路每月最高可刷 1 萬元。"
 },
 {
-"id": "ubot_happiness_credit",
-"name": "聯邦幸福 M 卡",
+"id": "ubot_jcb_credit",
+"name": "聯邦 吉鶴卡",
 "bankCode": "803",
-"bankName": "聯邦銀行",
+"bankName": "聯邦",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"航空、訂房、旅行社及高鐵台鐵等交通旅遊通路享最高 6% 現金回饋（需電子帳單）",
-"國內保費享最高 1.2% 回饋或最高 12 期 0 利率二選一"
+"國內一般消費 1%，自扣+登錄最高 2%",
+"日幣一般消費享 2.5% 無上限"
 ],
 "exclusions": [
-"交通旅遊 6% 每月回饋上限 300 元（約刷 6,000 元封頂）",
-"超商、全聯及稅款不計回饋"
+"非日幣其他國外一般消費僅 1%",
+"國內加碼需符合自動扣繳與登錄條件"
 ],
-"note": "國內高鐵台鐵通勤與旅遊訂房專用神卡"
+"note": "赴日旅遊熱門 JCB 卡別。"
 },
 {
 "id": "ubot_newnewbank_debit",
 "name": "聯邦 New New Bank 簽帳金融卡",
 "bankCode": "803",
-"bankName": "聯邦銀行",
+"bankName": "聯邦",
 "cardType": "DEBIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"一般消費享 0.5% 現金回饋無上限",
-"搭配 New New Bank 數位帳戶高利活存與每月跨行免手續費優惠"
+"一般消費提供基礎現金回饋與數位帳戶專屬活動"
 ],
 "exclusions": [
-"超商、全聯及繳稅費不計入一般消費回饋"
+"超商、全聯及代扣繳項目無回饋",
+"回饋細則隨聯邦季度活動調整"
 ],
-"note": "聯邦數位帳戶專屬金融卡，可選擇一卡通或悠遊卡功能"
+"note": "搭配 New New Bank 數位帳戶高利活存使用。"
 },
 {
-"id": "mega_esecond_credit",
-"name": "兆豐 e 秒刷鈦金卡",
+"id": "mega_lido_credit",
+"name": "兆豐 利多御璽卡",
 "bankCode": "017",
-"bankName": "兆豐銀行",
+"bankName": "兆豐",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 1.5,
+"rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內外網購最高享 3%~4% 現金回饋（含電子帳單與兆豐帳戶自扣加碼）",
-"非網購一般消費搭配自扣享最高 1.5% 回饋，單筆滿額享自動分 3 期 0 利率"
+"國外消費最高 3.1% 回饋",
+"綁定悠遊付符合門檻與登錄最高回饋 6%"
 ],
 "exclusions": [
-"網購加碼部分設有每月回饋上限，LINE Pay 等行動支付未必全數認列為網購",
-"超商、全聯、稅款及歐洲實體不回饋"
+"超商、全聯等非一般消費無回饋",
+"悠遊付高回饋有名額與消費門檻限制"
 ],
-"note": "網購分期兼回饋雙修卡，注意分期後是否影響特定加碼條件"
+"note": "國內一般消費最高 1%。"
 },
 {
-"id": "mega_debit",
-"name": "兆豐 MegaLite 數位帳戶簽帳金融卡",
-"bankCode": "017",
-"bankName": "兆豐銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"國內一般消費享 0.5% 現金回饋，搭配台灣 Pay 掃碼享公股銀行聯名加碼活動",
-"外幣帳戶可連動直接扣款，免收換匯手續費優惠"
-],
-"exclusions": [
-"超商代收、稅費與公用事業費不計回饋"
-],
-"note": "公股銀行數位帳戶主力金融卡"
-},
-{
-"id": "first_ileo_credit",
+"id": "firstbank_ileo_credit",
 "name": "第一銀行 iLEO 信用卡",
 "bankCode": "007",
 "bankName": "第一銀行",
@@ -556,36 +468,37 @@
 "rewardRatePercent": 2.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"指定網購、行動支付（LINE Pay、街口等）與海外消費享最高 2%~4% 現金回饋（需電子帳單+自扣）",
-"外幣消費享加碼回饋，適合小資數位族群"
+"指定網購與行動支付通路最高 3% 現金回饋",
+"國內一般消費 0.5%~2%（視自扣與指定條件）"
 ],
 "exclusions": [
-"行動支付加碼需單筆達門檻且有每月回饋上限",
-"超商、全聯及稅款不計入一般消費"
+"歐洲地區實體消費與超商/全聯除外",
+"加碼部分設有每期回饋上限"
 ],
-"note": "公股刷卡王第一銀行主力年輕化信用卡"
+"note": "2027 完整細則請留意第一銀行最新公告。"
 },
 {
-"id": "first_ileo_debit",
-"name": "第一銀行 iLEO 簽帳金融卡（粉獅卡）",
+"id": "firstbank_ipass_credit",
+"name": "第一銀行 一卡通聯名卡",
 "bankCode": "007",
 "bankName": "第一銀行",
-"cardType": "DEBIT",
+"cardType": "CREDIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
+"rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內一般消費 0.5% 現金回饋，綁定台灣 Pay 享公股高比例紅利或刷卡金加碼",
-"搭配 iLEO 數位帳戶享小額高利活存"
+"國內一般消費 1% 無上限",
+"日韓實體消費 3.5%（需電子帳單與一銀自扣）"
 ],
 "exclusions": [
-"超商、繳稅及規費不計入一般消費回饋"
+"超商、全聯與稅費無回饋",
+"日韓加碼需符合自扣條件"
 ],
-"note": "開立 iLEO 數位帳戶即可申辦"
+"note": "2027 續行細則依官方公告更新為準。"
 },
 {
-"id": "hncb_sny_credit",
-"name": "華南 SnY 信用卡",
+"id": "huanan_rich_credit",
+"name": "華南 超鑽現金回饋卡",
 "bankCode": "008",
 "bankName": "華南銀行",
 "cardType": "CREDIT",
@@ -593,36 +506,18 @@
 "rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"指定網購與行動支付通路享最高 3.5%~5% 現金回饋（需申請電子帳單與華南帳戶自扣）",
-"海外消費享最高 2.5% 回饋"
+"國內一般消費 1% 無上限（達成指定門檻可再加碼）",
+"海外消費最高 2% 起"
 ],
 "exclusions": [
-"高回饋有當期帳單一般消費低消門檻及每月回饋上限",
-"超商、全聯及公用事業代扣繳不計回饋"
+"歐盟實體消費及超商/全聯不列入一般消費",
+"加碼需達成指定任務條件"
 ],
-"note": "需留意華南各季公告之帳單門檻條件"
+"note": "適合公股銀行主往來客戶。"
 },
 {
-"id": "hncb_sny_debit",
-"name": "華南 SnY 簽帳金融卡",
-"bankCode": "008",
-"bankName": "華南銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般刷卡消費享 0.5% 現金回饋，結合台灣 Pay 享公股掃碼加碼優惠",
-"支援悠遊卡自動加值功能"
-],
-"exclusions": [
-"超商代收、稅費與規費不計回饋"
-],
-"note": "華南 SnY 數位帳戶專屬金融卡"
-},
-{
-"id": "tcb_dreamblue_credit",
-"name": "合作金庫 夢想藍卡（卡娜赫拉的小動物聯名卡）",
+"id": "tcb_lala_credit",
+"name": "合庫 樂活卡 / 卡納赫拉聯名卡",
 "bankCode": "006",
 "bankName": "合作金庫",
 "cardType": "CREDIT",
@@ -630,35 +525,17 @@
 "rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內一般消費 1%、國外消費 2% 現金回饋無上限",
-"指定行動支付、網購與綠色通路享最高 3% 回饋（需達當期一般消費門檻）"
+"國內外一般消費基礎現金回饋 1% 起",
+"指定網購、交通或行動支付通路享活動加碼"
 ],
 "exclusions": [
-"3% 加碼設有當期帳單低消門檻及每月上限",
-"超商、全聯及稅款不計回饋"
+"超商、全聯及學雜費無回饋",
+"加碼名額與上限依當季活動公告"
 ],
-"note": "合庫人氣最高之現金回饋卡"
+"note": "常搭配台灣 Pay 滿額回饋活動。"
 },
 {
-"id": "tcb_debit",
-"name": "合作金庫 Combo 簽帳金融卡",
-"bankCode": "006",
-"bankName": "合作金庫",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般刷卡消費享 0.3%~0.5% 現金回饋，搭配台灣 Pay 享 2% 以上公股掃碼回饋",
-"一卡整合金融提款、刷卡與電子票證功能"
-],
-"exclusions": [
-"超商、稅款、學費及代扣繳項目不回饋"
-],
-"note": "公股銀行通路廣，適合搭配台灣 Pay 使用"
-},
-{
-"id": "chb_my_credit",
+"id": "chb_myle_credit",
 "name": "彰化銀行 My 樂現金回饋卡",
 "bankCode": "009",
 "bankName": "彰化銀行",
@@ -667,110 +544,56 @@
 "rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"每月登錄享 6 大行動支付（台灣 Pay、LINE Pay、街口等）最高 3%~3.5% 現金回饋",
-"海外消費享最高 2.5% 回饋"
+"國內基礎 0.5%、海外基礎 1%",
+"指定行動支付登錄加碼最高 3.5%"
 ],
 "exclusions": [
-"行動支付加碼必須每月 1 日搶登錄，未登錄僅剩 0.5%",
-"超商、全聯及稅款不計回饋"
+"行動支付加碼需每月準時登錄",
+"超商、全聯不列入一般消費"
 ],
-"note": "行動支付需準時登錄方能享有高回饋"
+"note": "2027 年新權益請留意官方最新公告。"
 },
 {
-"id": "chb_debit",
-"name": "彰化銀行 e財寶數位帳戶簽帳金融卡",
-"bankCode": "009",
-"bankName": "彰化銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"國內一般消費享基礎現金回饋，綁定台灣 Pay 掃碼享公股加碼回饋",
-"支持多幣別提款與數位帳戶優惠"
-],
-"exclusions": [
-"超商代收、稅費與規費不計回饋"
-],
-"note": "適合彰銀 e財寶數位帳戶存戶"
-},
-{
-"id": "bot_green_credit",
-"name": "臺灣銀行 綠行卡",
-"bankCode": "004",
-"bankName": "臺灣銀行",
-"cardType": "CREDIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 1.2,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"國內外一般消費最高享 1.2% 現金回饋，指定綠色交通與環保通路最高享 6% 回饋",
-"一卡通鈦金商旅卡海外消費享 2.2% 回饋"
-],
-"exclusions": [
-"綠色通路 6% 加碼設有每月回饋上限與指定商家限制",
-"超商、全聯及稅款不計回饋"
-],
-"note": "台銀主打 ESG 環保與通勤族信用卡"
-},
-{
-"id": "bot_combo_debit",
-"name": "臺灣銀行 Combo 金融卡／VISA 金融卡",
+"id": "bot_debit",
+"name": "臺灣銀行 VISA 金融卡",
 "bankCode": "004",
 "bankName": "臺灣銀行",
 "cardType": "DEBIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
+"rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"一般刷卡享基礎回饋，綁定台灣 Pay 享公股銀行 2% 紅利點數或現金回饋活動",
-"學貸與公教帳戶最普及之金融卡"
+"國內外一般刷卡消費享基礎現金回饋",
+"搭配台灣 Pay 掃碼消費常有額外滿額折抵"
 ],
 "exclusions": [
-"超商代收、學費及稅款不列入一般消費回饋"
+"超商、稅費與公用事業代繳無回饋",
+"單筆低於門檻可能不計入活動"
 ],
-"note": "搭配台灣 Pay 掃碼消費回饋最優"
+"note": "公股銀行基本金融卡，免年費。"
 },
 {
 "id": "landbank_jcb_credit",
-"name": "土地銀行 JCB 一卡通聯名晶緻卡／極緻卡",
+"name": "土地銀行 JCB 晶緻卡 / 一卡通聯名卡",
 "bankCode": "005",
 "bankName": "土地銀行",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 1.0,
-"rewardName": "現金紅利",
-"bonusHighlights": [
-"國外消費享 2% 無上限回饋（極緻卡／指定活動），icash2.0 聯名鈦金卡國外 1.6%",
-"綁定台灣 Pay 掃碼消費享公股高比例加碼回饋"
-],
-"exclusions": [
-"國內一般消費基礎回饋約 0.4%~0.8%（視月消費級距與房貸戶資格而定）",
-"超商、全聯及稅款不計回饋"
-],
-"note": "適合土銀房貸戶或搭配台灣 Pay 行動支付使用"
-},
-{
-"id": "landbank_debit",
-"name": "土地銀行 VISA 金融卡",
-"bankCode": "005",
-"bankName": "土地銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
+"rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"一般刷卡消費享基礎現金回饋，綁定台灣 Pay 享公股掃碼加碼優惠",
-"即時扣款安全控管，免年費"
+"JCB 一般消費基礎現金回饋 0.5% 起",
+"台灣 Pay 掃碼及繳稅季節常有分期與滿額送刷卡金活動"
 ],
 "exclusions": [
-"超商、繳稅及代扣繳項目不計回饋"
+"超商、全聯及學雜費無回饋",
+"回饋上限依活動規則計算"
 ],
-"note": "土銀存戶日常刷卡與提款二合一卡片"
+"note": "公股穩健卡別，偶有免門檻滿百回饋活動。"
 },
 {
-"id": "tbb_sustainable_credit",
-"name": "臺灣企銀 永續生活一卡通／悠遊卡",
+"id": "tbb_green_credit",
+"name": "臺企銀 永續生活悠遊卡",
 "bankCode": "050",
 "bankName": "臺灣企銀",
 "cardType": "CREDIT",
@@ -778,184 +601,132 @@
 "rewardRatePercent": 1.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"具 Hokii 數位會員且台幣外幣帳戶達標，一般消費享加碼至 1.5%~2.5% 回饋",
-"指定綠色交通（高鐵、台鐵、共享運具）與綠色餐廳最高享 10% 回饋"
+"一般國內 0.5%、國外 1.5% 無上限",
+"搭配 Hokii 數位會員享國內含保費最高 1.5%、國外最高 2.5%、指定綠色通路最高 12.5%"
 ],
 "exclusions": [
-"高回饋需當期帳單一般消費滿 6,000 元及具備數位帳戶資格",
-"超商、全聯及稅款不計回饋"
+"高回饋須同時持有 Hokii 數位存款帳戶資格",
+"綠色通路加碼設每期上限"
 ],
-"note": "需搭配臺企銀 Hokii 數位帳戶才能解鎖完整加碼"
+"note": "活動期間公告至 2027/12/31。"
 },
 {
-"id": "tbb_hokii_debit",
-"name": "臺灣企銀 Hokii 數位帳戶簽帳金融卡",
-"bankCode": "050",
-"bankName": "臺灣企銀",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
+"id": "skbank_huanyu_credit",
+"name": "新光銀行 寰宇現金回饋卡",
+"bankCode": "103",
+"bankName": "新光銀行",
+"cardType": "CREDIT",
+"rewardType": "POINTS",
+"rewardRatePercent": 1.0,
+"rewardName": "現金點數",
 "bonusHighlights": [
-"一般刷卡享 0.5% 現金回饋，綁定台灣 Pay 享公股 2% 回饋活動",
-"享 Hokii 數位帳戶高利活存與跨轉跨提免手續費"
+"國內 0.6%+任務加碼 0.4%（最高 1%）；國外最高 3%",
+"行動支付/網購/影音任務達標最高 3%（指定加碼上限 200 點/期）"
 ],
 "exclusions": [
-"超商代收、稅費與規費不計回饋"
+"已自 2026/10/30 起停止受理新申辦及進件",
+"2024/3/1 起排除歐盟地區實體商店交易"
 ],
-"note": "開立 Hokii 數位帳戶即核發"
+"note": "既有卡友權益留意 2027/1/1 與台新銀行合併後之系統公告。"
 },
 {
-"id": "skbank_u_credit",
-"name": "新光銀行 悠遊聯名卡／新光三越聯名卡",
+"id": "skbank_skm_credit",
+"name": "新光銀行 新光三越御璽卡",
 "bankCode": "103",
 "bankName": "新光銀行",
 "cardType": "CREDIT",
 "rewardType": "POINTS",
 "rewardRatePercent": 0.3,
-"rewardName": "現金點數 / 紅利",
+"rewardName": "紅利點數",
 "bonusHighlights": [
-"JCB 悠遊聯名卡享每月 1 日登錄悠遊卡自動加值 10% 回饋",
-"新光三越聯名卡享館內購物折扣、免費停車及假日消費加碼（寰宇現金回饋卡已於 2026/10/30 停辦）"
+"新光三越館內單筆滿 3,000 元享平日紅利 2 倍、假日 3 倍（上限 10,000 點/月）",
+"館內當日累計滿 1,000 元加贈 1 小時停車，新光影城週一至四全票 6 折"
 ],
 "exclusions": [
-"原主力寰宇現金回饋卡已停止新申辦；2027 年起部分卡別權益調整縮水",
-"一般消費基礎回饋偏低，超商與稅款不回饋"
+"一般消費每 20 元積 1 點紅利（折抵換算約 0.3%）",
+"部分館內專櫃或非一般消費不適用"
 ],
-"note": "隨台新新光金控合併整合，新申辦建議留意官網最新公告"
-},
-{
-"id": "skbank_ou_debit",
-"name": "新光銀行 OU 點點簽帳金融卡",
-"bankCode": "103",
-"bankName": "新光銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.3,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般消費享基礎回饋，搭配 OU 數位帳戶享跨轉跨提免手續費與指定網購加碼",
-"支援 LINE Pay、街口支付等主流行動支付綁定"
-],
-"exclusions": [
-"超商、全聯及繳稅費不計回饋"
-],
-"note": "新光 OU 數位帳戶專屬簽帳金融卡"
+"note": "權益適用 2027/1/1~2027/7/31 結帳帳單。"
 },
 {
 "id": "feib_happy_credit",
-"name": "遠東商銀 遠東快樂信用卡",
+"name": "遠東 快樂信用卡",
 "bankCode": "805",
 "bankName": "遠東商銀",
+"cardType": "CREDIT",
+"rewardType": "CASHBACK",
+"rewardRatePercent": 6.0,
+"rewardName": "刷卡金",
+"bonusHighlights": [
+"指定日常通路及國內 LINE Pay 當月滿 5,000 元送 300 元（最高 6%）",
+"一般消費可累積 HAPPY GO 點數"
+],
+"exclusions": [
+"每月須限量登錄，每月上限 300 元",
+"未達 5,000 元門檻則無法領取滿額刷卡金"
+],
+"note": "2027 上半年新權益適用至 2027/6/30。"
+},
+{
+"id": "feib_family_credit",
+"name": "遠東 樂家+卡",
+"bankCode": "805",
+"bankName": "遠東商銀",
+"cardType": "CREDIT",
+"rewardType": "CASHBACK",
+"rewardRatePercent": 4.0,
+"rewardName": "刷卡金",
+"bonusHighlights": [
+"指定寵物通路最高 10%（加碼 9.5% 每月上限 400 元）",
+"指定家庭生活通路最高 4% 回饋"
+],
+"exclusions": [
+"海外消費 2.5% 不含指定歐洲國家實體交易",
+"加碼與指定活動合併計算上限"
+],
+"note": "2027 上半年新增肉球世界、指定寵物友善飯店。"
+},
+{
+"id": "kgibank_eslite_credit",
+"name": "凱基 誠品聯名卡",
+"bankCode": "809",
+"bankName": "凱基銀行",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.0,
-"rewardName": "現金回饋 / HAPPY GO點數",
-"bonusHighlights": [
-"指定百貨（遠東百貨、SOGO、巨城）、網購及行動支付登錄最高享 5% 現金回饋",
-"遠東集團通路消費可同步累積 HAPPY GO 點數"
-],
-"exclusions": [
-"5% 加碼需每月登錄且有回饋上限",
-"超商、全聯及稅款不計回饋"
-],
-"note": "遠百與 SOGO 百貨購物主力卡"
-},
-{
-"id": "feib_bankee_debit",
-"name": "遠東商銀 Bankee 簽帳金融卡",
-"bankCode": "805",
-"bankName": "遠東商銀",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.6,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"國內一般消費 0.6%、國外消費 1.5% 現金回饋無上限",
-"可直接連結 Bankee 社群數位帳戶高利活存"
-],
-"exclusions": [
-"超商代收、稅費與公用事業費不計回饋"
-],
-"note": "回饋無上限且門檻低，適合 Bankee 存戶"
-},
-{
-"id": "kgi_morebuy_credit",
-"name": "凱基銀行 魔BUY 信用卡",
-"bankCode": "809",
-"bankName": "凱基銀行",
-"cardType": "CREDIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 0.7,
 "rewardName": "現金點",
 "bonusHighlights": [
-"每月登錄且當月一般消費累積滿 3,000 元，綁定 LINE Pay、街口、Apple Pay 等 12 大行動支付享最高 4% 回饋（0.7%+3.3%）",
-"國外消費及國外網購享 2% 回饋無上限"
+"國內外一般消費基礎現金點回饋無上限",
+"誠品通路消費享額外加碼與專屬折扣"
 ],
 "exclusions": [
-"行動支付 3.3% 加碼必須每月登錄且需刷滿 3,000 元低消，上限 300 點/月（約刷 9,091 元封頂）",
-"現金點需累積滿 500 點方可兌換刷卡金，超商與全聯不計加碼"
+"超商、全聯及學費/稅費不計回饋",
+"現金點折抵與有效期限依銀行公告"
 ],
-"note": "行動支付覆蓋極廣，但務必記得每月登錄與達成低消"
-},
-{
-"id": "kgi_debit",
-"name": "凱基銀行 Karry 數位帳戶簽帳金融卡",
-"bankCode": "809",
-"bankName": "凱基銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般刷卡消費享基礎現金回饋，搭配 Karry 數位帳戶享跨行轉帳提款優惠",
-"支援主流行動支付綁定消費"
-],
-"exclusions": [
-"超商、稅款及規費不計入一般消費"
-],
-"note": "凱基數位帳戶標配金融卡"
+"note": "凱基主力生活聯名卡。"
 },
 {
 "id": "yuanta_diamond_credit",
-"name": "元大銀行 鑽金智富卡／鑽金卡",
+"name": "元大 鑽金智富卡 / 鑽金卡",
 "bankCode": "806",
 "bankName": "元大銀行",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.2,
-"rewardName": "現金回饋",
+"rewardName": "鑽金",
 "bonusHighlights": [
-"國內一般消費 1.2%、海外消費 2.2% 現金回饋無上限",
-"無需切換權益、無低消門檻，直接折抵次期帳單"
+"國內外一般消費免門檻享基礎無上限回饋",
+"海外消費具穩定回饋率"
 ],
 "exclusions": [
-"2027 年起停止新增鑽金點及高鐵商務車廂升等優惠，回歸純現金回饋",
-"超商、全聯、歐洲實體及稅款不計回饋"
+"2027/1/1 起停止新增鑽金點回饋，取消高鐵商務升等與簽單兌換",
+"超商、全聯及代扣繳項目除外"
 ],
-"note": "經典無腦現金回饋卡，2027 年縮減附加禮遇但核心現金回饋仍在"
-},
-{
-"id": "yuanta_debit",
-"name": "元大銀行 鑽金數位帳戶簽帳金融卡",
-"bankCode": "806",
-"bankName": "元大銀行",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"國內一般消費 0.5%、海外消費 1.5% 現金回饋無上限",
-"結合元大數位帳戶享每月免費跨轉跨提優惠"
-],
-"exclusions": [
-"超商代收、稅費與公用事業費不計回饋"
-],
-"note": "門檻低、回饋直接入帳之金融卡"
+"note": "留意 2027 年機場貴賓室超次收費及權益異動公告。"
 },
 {
 "id": "scsb_minion_credit",
-"name": "上海商銀 小小兵回饋卡／Teresa 卡",
+"name": "上海商銀 小小兵回饋卡",
 "bankCode": "011",
 "bankName": "上海商銀",
 "cardType": "CREDIT",
@@ -963,54 +734,37 @@
 "rewardRatePercent": 1.234,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"小小兵回饋卡國內一般消費 1.234%、國外 2.234% 無上限；Teresa 卡指定網購餐飲最高 3.8%",
-"綁定台灣行動支付登錄享掃碼感應筆筆加碼 5%（上限 100 元/月）"
+"國內一般消費 1.234%、國外一般消費 2.234%",
+"指定影城與環球影城具高回饋加碼（需自扣，留意 2027 延續公告）"
 ],
 "exclusions": [
-"Teresa 卡 3.8% 加碼設有每月上限，超商、全聯及稅款不計回饋"
+"歐洲實體交易及超商、全聯不計回饋",
+"指定加碼上限與門檻依年度公告調整"
 ],
-"note": "卡面吸睛且回饋規則簡單明確"
+"note": "2027 年影城加碼活動請待上海商銀最新公告確認。"
 },
 {
-"id": "scsb_cloudbank_debit",
-"name": "上海商銀 Cloud Bank 簽帳金融卡",
-"bankCode": "011",
-"bankName": "上海商銀",
-"cardType": "DEBIT",
-"rewardType": "CASHBACK",
-"rewardRatePercent": 0.5,
-"rewardName": "現金回饋",
-"bonusHighlights": [
-"一般刷卡消費享 0.5% 現金回饋，搭配 Cloud Bank 數位帳戶高利活存",
-"支援台灣 Pay 與各大行動支付綁定"
-],
-"exclusions": [
-"超商、稅款及規費不計入一般消費"
-],
-"note": "上海商銀數位帳戶專屬金融卡"
-},
-{
-"id": "rakuten_pandaj_credit",
-"name": "樂天信用卡 樂天 Panda J 卡",
+"id": "rakuten_panda_credit",
+"name": "樂天國際銀行 / 樂天信用卡",
 "bankCode": "826",
-"bankName": "樂天信用卡",
+"bankName": "樂天",
 "cardType": "CREDIT",
 "rewardType": "CASHBACK",
 "rewardRatePercent": 1.0,
-"rewardName": "現金回饋",
+"rewardName": "刷卡金",
 "bonusHighlights": [
-"日、韓、泰旅遊消費最高享 4% 現金回饋",
-"國內綁定 LINE Pay、街口支付享最高 3% 回饋，國內一般消費 1%"
+"日本旅遊與指定海外通路搭配登錄常有高回饋活動",
+"樂天網銀活儲提供 1.6% 無上限優惠"
 ],
 "exclusions": [
-"行動支付 3% 與海外加碼設有每月回饋上限",
-"超商、全聯及稅款不計入回饋"
+"樂天國際銀行本身無高回饋主力簽帳卡，主力消費為樂天信用卡",
+"部分加碼活動需逐月登錄"
 ],
-"note": "終身免年費政策友善，兼顧日本旅遊與國內行動支付"
+"note": "純網銀活存與日本旅遊信用卡搭配生態。"
 },
 {
 "id": "obank_orange_debit",
-"name": "王道銀行 O! Range 簽帳金融卡（低碳生活／一般卡）",
+"name": "王道銀行 O! Range 簽帳金融卡",
 "bankCode": "048",
 "bankName": "王道銀行",
 "cardType": "DEBIT",
@@ -1018,71 +772,71 @@
 "rewardRatePercent": 1.0,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"國內外一般消費享 1% 現金回饋無上限",
-"符合帳戶存款餘額條件後，LINE Pay 等指定行動支付與數位通路最高享 3%~3.8% 現金回饋"
+"國內外一般消費 1% 現金回饋無上限",
+"達成指定餘額條件綁定 LINE Pay 等通路最高 3.8%（限額）"
 ],
 "exclusions": [
-"加碼回饋需滿足指定帳戶活存餘額條件且有每月回饋上限",
-"超商、全聯及稅費不計回饋"
+"超商、全聯及學費/稅費除外",
+"認同卡與薪轉戶方案依各專屬網頁為準"
 ],
-"note": "全台無腦刷回饋最高之簽帳金融卡代表，純數位銀行無信用卡業務"
+"note": "超過百款卡面可選，免年費且即時扣款。"
 },
 {
 "id": "linebank_fast_debit",
-"name": "LINE Bank 快點卡（簽帳金融卡）",
+"name": "LINE Bank 快點卡",
 "bankCode": "824",
 "bankName": "LINE Bank",
 "cardType": "DEBIT",
-"rewardType": "POINTS",
+"rewardType": "CASHBACK",
 "rewardRatePercent": 0.5,
-"rewardName": "LINE POINTS",
+"rewardName": "現金回饋或 LINE POINTS",
 "bonusHighlights": [
-"國內外一般消費享 0.5% LINE POINTS 無上限，消費即時入點",
-"指定網購、外送、超商或 LINE Pay 檔期活動享「快點吃午餐／快點過週末」等最高 3%~5% 加碼"
+"可於 App 自由切換現金回饋或 LINE POINTS（新戶預設現金）",
+"配合快點吃午餐、快點過週末等權益切換享指定通路加碼"
 ],
 "exclusions": [
-"檔期加碼通常限制特定時段、單筆門檻與名額上限，需隨時關注 App 公告",
-"稅款、規費與部分代收不回饋"
+"回饋類型變更於下一筆交易生效，不溯及既往",
+"超商、全聯與代扣繳不適用回饋"
 ],
-"note": "純網銀主力金融卡，點數即時入帳體驗佳"
+"note": "純網銀主力簽帳金融卡，適合小資與學生族。"
 },
 {
-"id": "nextbank_jiangjiang_debit",
-"name": "將來銀行 將將卡（簽帳金融卡）",
+"id": "nextbank_dajiang_debit",
+"name": "將來銀行 大將卡",
 "bankCode": "823",
 "bankName": "將來銀行",
 "cardType": "DEBIT",
-"rewardType": "POINTS",
-"rewardRatePercent": 0.5,
-"rewardName": "N點",
+"rewardType": "CASHBACK",
+"rewardRatePercent": 1.5,
+"rewardName": "N點 / 現金回饋",
 "bonusHighlights": [
-"一般消費享 0.5% N點無上限（1 N點 = 1 元，可直接折抵消費轉現金入帳）",
-"當月登錄「理想生活」指定通路（LINE Pay、街口、外送、高鐵、海外等）單筆滿千再加碼 4.5%，最高 5%（上限 225 點/月）"
+"國內一般消費 1.5% 無上限",
+"國外一般消費 2.5% 無上限"
 ],
 "exclusions": [
-"0.5% 基本回饋採小數點後一位四捨五入，單筆刷滿 100 元以上才會有 1 N點",
-"超商、NCCC 小額支付平台、一卡通自動加值及稅費不回饋"
+"超商、全聯、稅款與代扣繳項目無回饋",
+"須符合簽帳商務御璽卡扣款帳戶規範"
 ],
-"note": "另有「大將卡」符合指定條件享國內 1.5%、國外 2.5% 無上限"
+"note": "現行 1.5%/2.5% 無上限優惠公告適用至 2027/3/31。"
 },
 {
 "id": "post_visa_debit",
-"name": "中華郵政 郵政 VISA 金融卡（含悠遊聯名金融卡）",
+"name": "中華郵政 VISA 金融卡",
 "bankCode": "700",
 "bankName": "中華郵政",
 "cardType": "DEBIT",
 "rewardType": "CASHBACK",
-"rewardRatePercent": 0.6,
+"rewardRatePercent": 0.5,
 "rewardName": "現金回饋",
 "bonusHighlights": [
-"一般刷卡消費享 0.5% 現金回饋，申請電子對帳單享 0.6% 現金回饋（新卡前 60 日滿額 1%）",
-"Klook 旅遊與高鐵國旅聯票享每週一及每月專屬滿額現折優惠（活動延續至 2027 年上半年）"
+"國內刷卡單筆滿 600 元或國外滿 4,000 元享 0.5% 現金回饋",
+"每週二蝦皮滿 1,100 折 110（至 2027/3/31）；Klook 滿額享現折"
 ],
 "exclusions": [
-"四大超商代收、稅款、學費、公用事業費用與悠遊卡自動加值無現金回饋",
-"無信用卡循環額度，帳戶餘額不足即無法交易"
+"未達國內 600 元 / 國外 4,000 元單筆門檻無回饋",
+"蝦皮與 Klook 優惠需領券/輸碼且限量"
 ],
-"note": "普及率最高之國民金融卡，申請電子帳單可小幅提升常態回饋至 0.6%"
+"note": "新領卡 60 日內首刷可享 1% 回饋（依郵政公告門檻）。"
 }
 ]
 }
